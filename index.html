@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture Market</title>
+    <link href="homepage-slice/syscom_icon-removebg-preview.png" type="image/x-icon" rel="icon"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" type="text/css" href="./css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+</head>
+
+<body>
+    <div>
+        <!-- Header -->
+        <div class="container-fluid" id="header_img">
+            <div class="container text-end">
+                <a href="#"><img src="homepage-slice/facebook-icon.png" alt="facebook" id="facebook1"></a>
+                <a href="#"><img src="homepage-slice/twitter-icon.png" alt="twitter-icon" id="twitter1"></a>
+                <a href="#"><img src="homepage-slice/pinterest-icon.png" alt="pinterest-icon" id="pinterest1"></a>
+                <a href="#"><img src="homepage-slice/instagram-icon.png" alt="instagram-icon" id="insta1"></a>
+            </div>
+        </div>
+
+        <!-- Navbar -->
+        <div id="navbar">
+            <nav class="navbar navbar-expand-lg  ">
+                <div class="container ">
+                    <div class="pt-3">
+                        <a class="navbar-brand  " href="#">
+                            <h4>Furniture Market</h4>
+                        </a>
+                    </div>
+                    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse mb-3 "
+                        id="navbarSupportedContent">
+                        <ul class="navbar-nav  mb-lg-0 ms-auto  ">
+                            <li class="nav-item  ">
+                                <a class="nav-link  " href="#home">Home</a>
+                            </li>
+                            <li class="nav-item  ">
+                                <a class="nav-link  " href="#contact_section">About Us</a>
+                            </li>
+                            <li class="nav-item  ">
+                                <a class="nav-link  " href="#product">Products</a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="nav-link  " href="#contact_section">Contact Us</a>
+                            </li>
+                            <li class="nav-item mx-2 ">
+                                <a class="nav-link bg-light rounded " href="#prodect"><img src="homepage-slice/login-icon.png" alt=""> Login</a>
+                            </li>
+                            <li class="nav-item mx-2 ">
+                                <a class="nav-link bg-light rounded " href="#prodect"><img src="homepage-slice/cart-icon.png" alt=""> Cart</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <!-- Slider -->
+        <div id="home">
+            <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="homepage-slice/slider-img1.jpg" class="d-block w-100" alt="slider-img1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="homepage-slice/slider-img2.jpg" class="d-block w-100" alt="slider-img2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="homepage-slice/slider-img3.jpg" class="d-block w-100" alt="slider-img3">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                    <span class="carousel-control-prev ms-5" aria-hidden="true"><img src="homepage-slice/slider-left-icon.png" alt="slider-left-icon"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                    <span class="carousel-control-next me-5" aria-hidden="true"><img src="homepage-slice/slider-right-icon.png" alt=""></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Hover images -->
+        <div class="container-fluid">
+            <div class="container">
+                <div class="row text-center  my-4">
+
+                    <div class="col-md-4 col-12 gx-1 my-3" >
+                        <div id="cat1">
+                            <img src="homepage-slice/cat-img1.jpg" id="cart_img"  class="img-fluid"
+                                alt="product-img1">
+                            <div id="text1">
+                                <h3 class="text_heading1">BEDROOM</h3>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-12 gx-1 my-3">
+                        <div id="cat1">
+                            <img src="homepage-slice/cat-img2.jpg" id="cart_img"  class="img-fluid"
+                                alt="product-img2">
+                            <div id="text2">
+                                <h3 class="text_heading2">LIVING&nbsp;ROOM</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-12 gx-1 my-3">
+                        <div id="cat1">
+                            <img src="homepage-slice/cat-img3.jpg" id="cart_img"  class="img-fluid"
+                                alt="product-img3">
+                            <div id="text3">
+                                <h3 class="text_heading3">DINNING&nbsp;ROOM</h3>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Textarea  -->
+        <div class="container-fluid" id="textarea">
+            <div class="container text-center py-5">
+                <h1>Handcrafted with Love</h1>
+                <p class="mt-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, temporibus
+                    necessitatibus. Amet provident quisquam dolores vitae inventore quia nesciunt sapiente ea enim?
+                    Consequatur voluptatibus saepe, nulla aliquam velit cum illum ullam nesciunt praesentium voluptatem fugit! Nisi quod harum praesentium hic. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Itaque incidunt cupiditate
+                </p>
+            </div>
+        </div>
+
+        <!-- Card images slider  -->
+        <section class="slider_container my-5" id="product">
+            <div class="container">
+                <hr>
+                <h3 class="brown_heading">BEDS COLLECTIONS</h3>
+                <hr>
+                <div class="swiper card_slider1 my-4">
+                    <div class="swiper-wrapper" id="carouselBedsAutoplaying">
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img1.jpg" class="img-fluid" alt="product-img1">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Bed #1</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img2.jpg" class="img-fluid" alt="product-img1">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Bed #2</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img3.jpg" class="img-fluid" alt="product-img1">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Bed #3</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img4.jpg" class="img-fluid" alt="product-img1">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Bed #4</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img1.jpg" class="img-fluid" alt="product-img">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Bed #5</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img2.jpg" class="img-fluid" alt="product-img1">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Bed #6</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img3.jpg" class="img-fluid" alt="product-img1">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Bed #7</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img4.jpg" class="img-fluid" alt="product-img1">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Bed #8</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselBedsAutoplaying" data-bs-slide="prev">
+                        <span class="carousel-control-prev" id="bedsprev" aria-hidden="true"><img src="homepage-slice/product-left-icon.png" alt=""></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselBedsAutoplaying" data-bs-slide="next">
+                        <span class="carousel-control-next" id="bedsnext" aria-hidden="true"><img src="homepage-slice/product-right-icon.png" alt=""></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="slider_container my-5">
+            <div class="container">
+                <hr>
+                <h3 class="brown_heading">SOFA SET COLLECTIONS</h3>
+                <hr>
+                <div class="swiper card_slider2 my-4">
+                    <div class="swiper-wrapper" id="carouselSofaAutoplaying">
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img5.jpg" class="img-fluid" alt="product-img">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Sofa #1</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img6.jpg" class="img-fluid" alt="product-img1">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Sofa #2</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img7.jpg" class="img-fluid" alt="product-img1">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Sofa #3</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img8.jpg" class="img-fluid" alt="product-img1">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Sofa #4</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img5.jpg" class="img-fluid" alt="product-img">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Sofa #5</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img6.jpg" class="img-fluid" alt="product-img1">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Sofa #6</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img7.jpg" class="img-fluid" alt="product-img1">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Sofa #7</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="img_box text-center">
+                                <img src="homepage-slice/product-img8.jpg" class="img-fluid" alt="product-img1">
+                                <div class="pb-2 pt-3 text-center">
+                                    <h5>Sofa #8</h5>
+                                    <h5><span class="opacity_price">Price At</span> <span class="price">Rs.14000</span> </h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselSofaAutoplaying" data-bs-slide="prev">
+                        <span class="carousel-control-prev" id="sofaprev" aria-hidden="true"><img src="homepage-slice/product-left-icon.png" alt=""></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselSofaAutoplaying" data-bs-slide="next">
+                        <span class="carousel-control-next" id="sofanext" aria-hidden="true"><img src="homepage-slice/product-right-icon.png" alt=""></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Brand Logo  -->
+        <div class="container-fluid" id="blob_area">
+            <div class="container">
+                <div class="row  justify-content-center  my-5">
+                    <div class="col-auto ">
+                        <img src="homepage-slice/partner-logo1.jpg" alt="partner-logo1" class="img-fluid">
+                    </div>
+                    <div class="col-auto ">
+                        <img src="homepage-slice/partner-logo2.jpg" alt="partner-logo2" class="img-fluid">
+                    </div>
+                    <div class="col-auto ">
+                        <img src="homepage-slice/partner-logo3.jpg" alt="partner-logo3" class="img-fluid">
+                    </div>
+                    <div class="col-auto ">
+                        <img src="homepage-slice/partner-logo4.jpg" alt="partner-logo4" class="img-fluid">
+                    </div>
+                    <div class="col-auto ">
+                        <img src="homepage-slice/partner-logo5.jpg" alt="partner-logo5" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Blog images  -->
+        <div class="container-fluid">
+            <div class="container" id="blog_text">
+                <div class="row text-center gy-4 mt-4">
+                    <div class="col-md-12 gx-0 text-start">
+                        <hr>
+                        <h3 class="brown_heading">BLOG</h3>
+                        <hr>
+                    </div>
+                    <div class="col-md-4 col-12 gx-1">
+                        <div>
+                            <img src="homepage-slice/blog-img1.jpg"  id="blog_img" class="img-fluid" alt="blog-img1">
+                            <div class="pb-2 pt-3 text-start" >
+                                <h6 id="blog_heading">The Art and Craft of Handmade</h6>
+                                <p><span class="opacity_blog_text" >By Sharon Austin <br>December 24,2015</span></p>
+                                <p class="blog_pera">Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, veritatis sed? Ipsa maiores aspernatur cum corrupti. <br> <a href="#" class="read_more">READ MORE</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-12 gx-1">
+                        <div>
+                            <img src="homepage-slice/blog-img2.jpg"  id="blog_img" class="img-fluid" alt="blog-img2">
+                            <div class="pb-2 pt-3 text-start" >
+                                <h6 id="blog_heading">La ville en hiver</h6>
+                                <p><span class="opacity_blog_text" >By Sharon Austin <br>December 24,2015</span></p>
+                                <p class="blog_pera">Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, veritatis sed? Ipsa maiores aspernatur cum corrupti. <br> <a href="#" class="read_more">READ MORE</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 col-12 gx-0">
+                        <div>
+                            <img src="homepage-slice/blog-img3.jpg"  id="blog_img" class="img-fluid"
+                                alt="blog-img3">
+                            <div class="pb-2 pt-3 text-start" >
+                                <h6 id="blog_heading">Design at a Crosshouses</h6>
+                                <p><span class="opacity_blog_text" >By Sharon Austin <br>December 24,2015</span></p>
+                                <p class="blog_pera">Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, veritatis sed? Ipsa maiores aspernatur cum corrupti. <br> <a href="#" class="read_more">READ MORE</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonial  -->
+        <div class="container-fluid mt-5 mb-3" id="testimonial">
+            <div class="container">
+                <div class="row text-center py-5">
+                    <h2>CUSTOMER TESTIMONIALS</h2>
+                    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active p-5 my-5"
+                             id="testi_pera">
+                                <p class="blog_pera">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, qui
+                                    soluta ut voluptatibus corrupti earum? Lorem ipsum dolor sit amet.Lorem ipsum dolor sit amet consectetur dipisicing elit. Vel, qui soluta ut voluptatibus</p>
+                                <h5>-Belinda MicKay1-</h5>
+                                <p>The Haritage House</p>
+                            </div>
+                            <div class="carousel-item  p-5 my-5" id="testi_pera">
+                                <p class="blog_pera">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, qui
+                                    soluta ut voluptatibus corrupti earum? Lorem ipsum dolor sit amet.Lorem ipsum dolor sit amet consectetur pisicing elit. Vel, qui soluta ut voluptatibus</p>
+                                <h5>-Belinda MicKay2-</h5>
+                                <p>The Haritage House</p>
+                            </div>
+                            <div class="carousel-item  p-5 my-5" id="testi_pera">
+                                <p class="blog_pera">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, qui
+                                    soluta ut voluptatibus orrupti earum? Lorem ipsum dolor sit amet.Lorem ipsum dolor sit amet consecteturadipisicing elit. Vel, qui soluta ut voluptatibus</p>
+                                <h5>-Belinda MicKay3-</h5>
+                                <p>The Haritage House</p>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                            <span class="carousel-control-prev" aria-hidden="true"><img src="homepage-slice/feedback-left-icon.jpg" alt=""></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                            <span class="carousel-control-next" aria-hidden="true"><img src="homepage-slice/feedback-right-icon.jpg" alt=""></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contect section  -->
+        <div class="container" id="contact_section">
+            <div class="row">
+                <div class="col-md-3" id="about">
+                    <hr>
+                    <h5  class="cont_sec">ABOUT</h5>
+                    <hr>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Mollitia recusandae distinctio magni illo ipsa totam ut molestias debitis odit dolor? Lorem ipsum dolor sit amet. Lorem ipsum dolor it amet consectetur adipisicing elit. Necessitatibus nesciunt animi dicta nulla hic in!</p>
+                    <a href="#"><img src="homepage-slice/bottom-facebook-icon.png" alt="bottom-facebook-icon" id="facebook"></a>
+                    <a href="#"><img src="homepage-slice/bottom-twitter-icon.png" alt="bottom-twitter-icon" id="twitter"></a>
+                    <a href="#"><img src="homepage-slice/bottom-pinterest-icon.png" alt="bottom-pinterest-icon" id="pinterest"></a>
+                    <a href="#"><img src="homepage-slice/bottom-insta-icon.png" alt="bottom-insta-icon" id="insta"></a>
+                </div>
+                <div class="col-md-3" id="links">
+                    <hr>
+                    <h5  class="cont_sec">QUICK LINKS</h5>
+                    <hr>
+                    <p><a href="#">Home</a></p>
+                    <p><a href="#">Products</a></p>
+                    <p><a href="#">About us</a></p>
+                    <p><a href="#">Contact us</a></p>
+                </div>
+                <div class="col-md-3" id="links">
+                    <hr>
+                    <h5  class="cont_sec">OUR CATEGORIES</h5>
+                    <hr>
+                    <p><a href="#">Bedrooms</a></p>
+                    <p><a href="#">Dinning Rooms</a></p>
+                    <p><a href="#">Living Rooms</a></p>
+                </div>
+                <div class="col-md-3">
+                    <hr>
+                    <h5  class="cont_sec">NEWSLETTER</h5>
+                    <hr>
+                    <form>
+                        <input type="email" placeholder="Enter your email address..." id="email" class="my-2">
+
+                        <input type="submit" value="SEND" id="submit">
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer section  -->
+        <div class="container-fluid" id="footer">
+            <div class="container">
+                <div class="row py-3  mt-4">
+                    <div class="col-md-7 col-7 text-start pt-2">
+                        <p>&copy;2018 Furniture Market. Design by Syscom Softech (P) Ltd.</p>
+                    </div>
+                    <div class="col-md-5 col-5 text-end">
+                        <a href=""><img src="homepage-slice/payment-icon1.png" alt="payment-icon1"></a>
+                        <a href=""><img src="homepage-slice/payment-icon2.png" alt="payment-icon2"></a>
+                        <a href=""><img src="homepage-slice/payment-icon3.png" alt="payment-icon3.png"></a>
+                        <a href=""><img src="homepage-slice/payment-icon4.png" alt="payment-icon4.png"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"></script>
+
+    <script src="./js/swiper.js"></script>
+
+    <script src="./js/image_hover.js"></script>
+</body>
+</html>

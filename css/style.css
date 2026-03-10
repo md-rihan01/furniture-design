@@ -1,0 +1,321 @@
+/* Header  */
+
+#header_img{
+    background-color: #59423a;
+    padding: 0.8%;
+    padding-right: 5.5%;
+    position: -webkit-sticky;
+    position: sticky;
+}
+
+#header_img img{
+    width: 1.4rem;
+    margin-right: 0.5%;
+   
+}
+
+#facebook1:hover{
+    
+    content: url(../homepage-slice/facebook-icon-hover.png);
+
+}
+#twitter1:hover{
+    content: url(../homepage-slice/twitter-icon-hover.png);
+}
+#pinterest1:hover{
+    content: url(../homepage-slice/pinterest-icon-hover.png);
+}
+#insta1:hover{
+    content: url(../homepage-slice/instagram-icon-hover.png);
+}
+
+/* Navbar */
+
+#navbar{
+    background-color: #f5f5f5; 
+    font-weight: 300; 
+    font-size: 120%;
+}
+
+#navbarSupportedContent{
+    font-size:smaller;
+} 
+
+
+ /* Hover Images */
+
+#cart_img{
+    height: 90%; width: 95%;
+}
+
+#cat1{
+    position: relative;
+    
+    
+}
+/* 1st card images */
+#text1{
+    position: absolute;
+    width: 93%;
+    height: 97.5%;
+    top: 1.3%;
+    color: white;
+    left: 3.5%;
+   
+}
+
+#text1:hover{
+    color: white;
+    background-color: rgba(255, 255, 255, 0.685);
+    
+    
+    
+}
+.text_heading1{
+    margin-top: 40%;
+    width: 90%;
+    margin-left: 5%;
+    
+}
+
+.text_heading1.active {
+    border-bottom: 2px solid aliceblue;
+    border-top: 2px solid aliceblue;
+    padding: 0.5em;
+}
+
+/* 2st card images */
+#text2{
+    position: absolute;
+    width: 93%;
+    height: 97.5%;
+    top: 1%;
+    color: white;
+    left: 3.5%;
+   
+}
+
+#text2:hover{
+    color: white;
+    background-color: rgba(255, 255, 255, 0.685);
+    
+    
+    
+}
+.text_heading2{
+    margin-top: 40%;
+    width: 90%;
+    margin-left: 5%;
+
+    
+}
+
+.text_heading2.active {
+    border-bottom: 2px solid aliceblue;
+    border-top: 2px solid aliceblue;
+    padding: 0.5em;
+}
+
+/* 3st card images */
+#text3{
+    position: absolute;
+    width: 93%;
+    height: 97.5%;
+    top: 1%;
+    color: white;
+    left: 3.5%;
+   
+}
+
+#text3:hover{
+    color: white;
+    background-color: rgba(255, 255, 255, 0.685);
+    
+    
+    
+}
+.text_heading3{
+    margin-top: 40%;
+    width: 90%;
+    margin-left: 5%;
+    
+}
+
+.text_heading3.active {
+    border-bottom: 2px solid aliceblue;
+    border-top: 2px solid aliceblue;
+    padding: 0.5em;
+}
+
+/* Textarea  */
+
+#textarea div{
+    text-align: justify;
+}
+
+#textarea h1{
+    font-weight: 300;
+}
+
+#textarea{
+    background-color: #59423a; 
+    color: white; 
+    font-weight: 300;
+}
+
+#textarea p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.opacity_price{
+    opacity: 0.4;
+}
+
+.price{
+    color:  #59423a;
+}
+
+/* Testimonial */
+
+#testimonial{
+    background-image: url(../homepage-slice/feedback-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#testimonial h5{
+    color: #59423a;
+}
+
+#testimonial h2{
+    color: white; 
+    font-weight: 200;
+}
+
+.brown_heading{
+    color: #59423a;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#testi_pera{
+    background-color: rgba(255, 255, 255, 0.842);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: large;
+}
+
+#carouselExampleAutoplaying{
+    width: 80%;
+    margin-left: 10%;
+    font-weight: 100;
+}
+
+/*blog_img*/
+
+.read_more{
+    text-decoration: none; 
+    color: black;
+}
+
+#blog_img{
+    height: 98%; 
+    width: 98%;
+}
+
+#blog_img div{
+    text-align: justify; 
+    width: 97%;
+}
+
+.opacity_blog_text{
+    opacity: 0.4; 
+    font-size: small;
+}
+
+/* About */
+
+#facebook:hover{
+    content: url(../homepage-slice/bottom-facebook-icon-hover.png);
+
+}
+#twitter:hover{
+    content: url(../homepage-slice/bottom-twitter-icon-hover.png);
+}
+#pinterest:hover{
+    content: url(../homepage-slice/bottom-pinterest-icon-hover.png);
+}
+#insta:hover{
+    content: url(../homepage-slice/bottom-insta-icon-hover.png);
+}
+#links a{
+    text-decoration: none;
+    color: #594335;
+    font-weight: 500;
+}
+#email{
+    border: none;
+    background-color: #f5f5f5;
+    width: 100%;
+    font-size: 80%;
+    padding: 5%;
+}
+#submit{
+    margin-top: 4%;
+    border: none;
+    width: 100%;
+    padding: 4%;
+    text-align: center;
+    background-color: #ca8b00;
+    border-radius: 5px;
+    color: white;
+
+}
+
+
+#blog_heading{
+    color: #594335;
+    
+}
+
+#blob_area{
+    background-color: #f5f5f5;
+}
+
+
+
+#contact_section{
+    font-weight: 300;
+    font-size: 95%;
+}
+#contact_section p{
+    text-align: justify;
+    font-size: 80%;
+}
+
+.cont_sec{
+    font-weight: 500;
+    font-size: 110%;
+    color: #594335;
+}
+
+#blog_text{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.blog_pera{
+    font-size:smaller;
+    font-weight:100;
+}
+
+
+/* Footer  */
+
+#footer{
+    background-color: #59423a; 
+    color: white;
+    font-size: 85%; 
+    font-weight: 600;
+}
+
+
+
+
+
